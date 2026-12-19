@@ -1,2 +1,2 @@
 # h-alpha
-Star Map &amp; Interstellar Explorations  Web App
+Star Map & Interstellar Explorations  Web App
